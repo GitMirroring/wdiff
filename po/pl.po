@@ -1,15 +1,15 @@
 # Polish translation of wdiff messages
-# Copyright (C) 1996 Free Software Foundation, Inc.
-# Rafa³ Maszkowski <rzm@pdi.net>, 1996-1997
+# Copyright (C) 1996, 1997, 2001, 2003 Free Software Foundation, Inc.
+# Rafa³ Maszkowski <rzm@icm.edu.pl>, 1996-1997, 2001, 2003
 # Pawe³ Krawczyk - t³umaczenie inf. o prawach aut.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: wdiff 0.5.1\n"
+"Project-Id-Version: wdiff 0.5g\n"
 "POT-Creation-Date: 1999-07-05 20:35-0400\n"
-"PO-Revision-Date: 1997-02-23 08:46+0200\n"
-"Last-Translator: Rafa³ Maszkowski <rzm@pdi.net>\n"
-"Language-Team: Polish <pl@li.org>\n"
+"PO-Revision-Date: 2003-02-20 18:30+0100\n"
+"Last-Translator: Rafa³ Maszkowski <rzm@icm.edu.pl>\n"
+"Language-Team: Polish <translation-team-pl@lists.sourceforge.net>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=ISO-8859-2\n"
 "Content-Transfer-Encoding: 8-bit\n"
@@ -17,69 +17,66 @@ msgstr ""
 #: src/mdiff.c:398
 #, c-format
 msgid "%s (for regexp `%s')"
-msgstr ""
+msgstr "%s (dla wyra¿enia regularnego `%s')"
 
 #: src/mdiff.c:917 src/wdiff.c:1329
-#, fuzzy
 msgid "Only one file may be standard input."
-msgstr "Oba pliki nie mog± byæ standardowym wej¶ciem."
+msgstr "Tylko jeden plik mo¿e byæ standardowym wej¶ciem."
 
 #: src/mdiff.c:932 src/wdiff.c:592
 msgid "Directories not supported"
-msgstr "Nie zajmujê siê katalogami"
+msgstr "Katalogi nie s± obs³ugiwane"
 
 #: src/mdiff.c:1075
-#, fuzzy, c-format
+#, c-format
 msgid "Reading %s"
-msgstr "Czytam %s ..."
+msgstr "Czytanie %s"
 
+# plural? - rzm
 #: src/mdiff.c:1198
-#, fuzzy, c-format
+#, c-format
 msgid ", %d items\n"
-msgstr "%d linii\n"
+msgstr "%d elementów\n"
 
+# plural? - rzm
 #: src/mdiff.c:1276
-#, fuzzy, c-format
+#, c-format
 msgid "Read summary: %d files, %d items\n"
-msgstr "Podsumowanie czytania: %d plików, %d linii\n"
+msgstr "Podsumowanie czytania: %d plików, %d elementów\n"
 
 #: src/mdiff.c:1671
-#, fuzzy
 msgid "Sorting"
-msgstr "Sortujê ..."
+msgstr "Sortowanie"
 
 #: src/mdiff.c:1688
-#, fuzzy
 msgid ", clustering"
-msgstr "£±czenie ..."
+msgstr ", ³±czenie"
 
 #: src/mdiff.c:1857 src/mdiff.c:1920
-#, fuzzy
 msgid ", done\n"
-msgstr " zrobione\n"
+msgstr ", zrobione\n"
 
 #: src/mdiff.c:1907
-#, fuzzy
 msgid "Sorting members"
-msgstr "Sortujê ..."
+msgstr "Sortowanie elementów"
 
 #: src/mdiff.c:1939
-#, fuzzy, c-format
+#, c-format
 msgid "Work summary: %d clusters, %d members\n"
-msgstr "Podsumowanie pracy: %d z³±czeñ, %d cz³onków, %d zduplikowanych linii\n"
+msgstr "Podsumowanie pracy: %d z³±czeñ, %d elementów\n"
 
 #: src/mdiff.c:2317
-#, fuzzy, c-format
+#, c-format
 msgid "Work summary: %d clusters, %d members, %d overlaps\n"
-msgstr "Podsumowanie pracy: %d z³±czeñ, %d cz³onków, %d zduplikowanych linii\n"
+msgstr "Podsumowanie pracy: %d z³±czeñ, %d elementów, %d zduplikowanych linii\n"
 
 #: src/mdiff.c:2372 src/wdiff.c:243
 msgid "Select a terminal through the TERM environment variable."
-msgstr ""
+msgstr "Wybranie terminala poprzez zmienn± ¶rodowiskow± TERM."
 
 #: src/mdiff.c:2375 src/wdiff.c:246
 msgid "Could not access the termcap data base."
-msgstr "Nie mam dostêpu do bazy termcap-a."
+msgstr "Nie ma dostêpu do bazy termcap-a."
 
 #: src/mdiff.c:2377 src/wdiff.c:248
 #, c-format
@@ -118,18 +115,19 @@ msgid ""
 "mdiff - Studies multiple files and searches for similar sequences, it then\n"
 "produces possibly detailed lists of differences and similarities.\n"
 msgstr ""
+"mdiff - szuka podobnych ci±gów w plikach i tworzy mo¿liwie najbardziej\n"
+"szczegó³ow± listê ró¿nic i podobieñstw.\n"
 
 #: src/mdiff.c:3808
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "\n"
 "Usage: %s [OPTION]... [FILE]...\n"
 msgstr ""
 "\n"
-"U¿ycie: %s [OPCJA]... PLIK...\n"
+"Sk³adnia %s [OPCJA]... [PLIK]...\n"
 
 #: src/mdiff.c:3812
-#, fuzzy
 msgid ""
 "\n"
 "Operation modes:\n"
@@ -139,11 +137,11 @@ msgid ""
 "      --version          output version information and exit\n"
 msgstr ""
 "\n"
-"  -t, --threshold=LINIE   nie bierz pod uwagê z³±czeñ mniej ni¿ LINIE linii\n"
-"  -s, --statistics        podaj statystyki przez stdout\n"
-"  -v, --verbose           pokazuj przebieg opracji przez stderr\n"
-"      --help              wy¶wietl ten opis i zakoñcz\n"
-"      --version           wypisz informacjê o wersji i zakoñcz\n"
+"Tryby dzia³ania:\n"
+"  -h                      (ignorowane)\n"
+"  -v, --verbose           pokazanie przebiegu operacji przez stderr\n"
+"      --help              wy¶wietlenie tego opisu i zakoñczenie\n"
+"      --version           wypisanie informacji o wersji i zakoñczenie\n"
 
 #: src/mdiff.c:3819
 msgid ""
@@ -155,6 +153,13 @@ msgid ""
 "  -V, --show-links        give file and line references in annotations\n"
 "  -t, --expand-tabs       expand tabs to spaces in the output\n"
 msgstr ""
+"\n"
+"Formatowanie wyniku:\n"
+"  -T, --initial-tab       TAB zamiast pocz±tkowej spacji\n"
+"  -l, --paginate          formatowanie wyników przez `pr'\n"
+"  -S, --string[=STRING]   u¿ycie drugie £AÑCUCHA podanego przez uzytkownika\n"
+"  -V, --show-links        podawanie odno¶ników do plików i linii\n"
+"  -t, --expand-tabs       zamiana TABów na spacje w wyniku\n"
 
 #: src/mdiff.c:3828
 msgid ""
@@ -162,9 +167,11 @@ msgid ""
 "Debugging:\n"
 "  -0, --debugging   output many details about what is going on\n"
 msgstr ""
+"\n"
+"Debugging:\n"
+"  -0, --debugging   podawanie wielu szczegó³ów o tym co siê dzieje\n"
 
 #: src/mdiff.c:3833
-#, fuzzy
 msgid ""
 "\n"
 "Word mode options:\n"
@@ -180,27 +187,19 @@ msgid ""
 "  -O, --item-regexp=REGEXP    compare items as defined by REGEXP\n"
 "  -W, --word-mode             compare words instead of lines\n"
 msgstr ""
-"Argumenty obowi±zkowe dla d³ugich opcji s± obowi±zkowe te¿ dla krótkich.\n"
 "\n"
-"  -C, --copyright            wypisz informacje o prawach autorskich i "
-"zakoñcz\n"
-"  -V, --version              wypisz informacjê o wersji i zakoñcz\n"
-"  -1, --no-deleted           nie pokazuj skasowanych s³ów\n"
-"  -2, --no-inserted          nie pokazuj dodanych s³ów\n"
-"  -3, --no-common            nie pokazuj wspólnych s³ów\n"
-"  -a, --auto-pager           wywowaj zawsze program do ogl±dania plików\n"
-"  -h, --help                 wy¶wietl ten opis i zakoñcz\n"
-"  -i, --ignore-case          traktuj tak samo ma³e i du¿e litery porównuj±c\n"
-"  -l, --less-mode            odmiana trybu drukowania dla \"less\"\n"
-"  -n, --avoid-wraps          nie przeno¶ pól miêdzy liniami\n"
-"  -p, --printer              nadrukowanie znaków na siebie\n"
-"  -s, --statistics           podaj ile s³ów zosta³o usuniêtych, dodanych "
-"itp.\n"
-"  -t, --terminal             u¿yj termcapa do wy¶wietlania na terminalu\n"
-"  -w, --start-delete=£ANCUCH £ANCUCH oznaczaj±cy pocz±tek obszaru kasowania\n"
-"  -x, --end-delete=£ANCUCH   £ANCUCH oznaczaj±cy koniec obszaru kasowania\n"
-"  -y, --start-insert=£ANCUCH £ANCUCH oznaczj±cy pocz±tek obszaru dodanego\n"
-"  -z, --end-insert=£ANCUCH   £ANCUCH oznaczaj±cy koniec obszaru dodanego\n"
+"Opcje trybu porównywania s³ów:\n"
+"  -1, --no-deleted             bez pokazywania skasowanych s³ów\n"
+"  -2, --no-inserted            bez pokazywania dodanych s³ów\n"
+"  -3, --no-common              bez pokazywania wspólnych s³ów\n"
+"  -A, --auto-pager             wywo³anie zawsze programu do ogl±dania plików\n"
+"  -k, --less-mode              odmiana trybu drukowania dla \"less\"\n"
+"  -m, --avoid-wraps            bez przenoszenia pól miêdzy liniami\n"
+"  -o, --printer                nadrukowanie znaków na siebie\n"
+"  -z, --terminal               u¿ywanie termcapa do pisania na terminalu\n"
+"  -K, --no-init-term           jak -z, ale bez termcapowych init/term\n"
+"  -O, --item-regexp=WYRREG     porównywanie elementów wg definicji WYRREG\n"
+"  -W, --word-mode              porównywanie s³ów zamiast linii\n"
 
 #: src/mdiff.c:3849
 msgid ""
@@ -212,6 +211,15 @@ msgid ""
 "*  -q, --brief                 only says if files differ (binary default)\n"
 "*      --horizon-lines=LINES   keep LINES lines in common prefixes/suffixes\n"
 msgstr ""
+"\n"
+"Porównywanie plików:\n"
+"*  -H, --speed-large-files     przy¶pieszenie je¿eli jest du¿o ma³ych ró¿nic\n"
+"*  -a, --text                  podawanie ró¿nic miêdzy liniami (domy¶lne dla\n"
+"                                 trybu tekstowego)\n"
+"*  -d, --minimal               próba znalezienia mniejszego zestawu zmian\n"
+"*  -q, --brief                 tylko informacja czy pliki siê ró¿ni±\n"
+"                                 (domy¶lnie dla trybu binarnego)\n"
+"*      --horizon-lines=LINIE   keep LINES lines in common prefixes/suffixes ???\n"
 
 #: src/mdiff.c:3859
 msgid ""
@@ -225,6 +233,17 @@ msgid ""
 "*  -s, --report-identical-files    report when two files are the same\n"
 "*  -x, --exclude=PATTERN           ignore files (dirs) matching PATTERN\n"
 msgstr ""
+"\n"
+"Porównywanie katalogów:\n"
+"*  -N, --new-file                  traktowanie brakuj±cych plików jako pustych\n"
+"*  -P, --unidirectional-new-file   traktowanie plików brakuj±cych w starszej\n"
+"                                     wersji jako pustych\n"
+"*  -S, --starting-file=PLIK        wznowienie porównywania katalogów od PLIKU\n"
+"*  -X, --exclude-from=PLIK         zignorowanie plików pasuj±cych do wzorów z\n"
+"                                     PLIKU\n"
+"*  -r, --recursive                 rekurencyjne porównanie katalogów\n"
+"*  -s, --report-identical-files    informowanie o tym, ¿e pliki s± takie same\n"
+"*  -x, --exclude=WZORZEC           ignorowanie plików i katalogów pasuj±cych do WZORCA\n"
 
 #: src/mdiff.c:3871
 msgid ""
@@ -236,6 +255,13 @@ msgid ""
 "  -i, --ignore-case                    ignore case differences\n"
 "  -w, --ignore-all-space               ignore white space\n"
 msgstr ""
+"\n"
+"Ignoring text:\n"
+"  -B, --ignore-blank-lines             ignorowanie pustych linii\n"
+"*  -I, --ignore-matching-lines=WYRREG  ignorowanie linii pasuj±cych do WYRREG\n"
+"  -b, --ignore-space-change            ignorowanie zmiany ilo¶ci odstêpów\n"
+"  -i, --ignore-case                    ignorowanie zmian ma³e-wielkie litery\n"
+"  -w, --ignore-all-space               ignorowanie odstêpów\n"
 
 #: src/mdiff.c:3879
 msgid ""
@@ -245,6 +271,11 @@ msgid ""
 "  -J, --minimum-size=ITEMS   ignore clusters not having that many ITEMS\n"
 "  -j, --ignore-delimiters    do not count items having only delimiters\n"
 msgstr ""
+"\n"
+"Clustering:\n"
+"  -G, --relist-files         list all input files with annotations\n"
+"  -J, --minimum-size=ELEMENTOW   zignorowanie  not having that many ITEMS\n"
+"  -j, --ignore-delimiters    do not count items having only delimiters\n"
 
 #: src/mdiff.c:3887
 msgid ""
@@ -260,6 +291,18 @@ msgid ""
 "*      --unchanged-line-format=FORMAT    use FORMAT for unchanged line\n"
 "*      --line-format=FORMAT              --{old,new,unchanged}-line-format\n"
 msgstr ""
+"\n"
+"Szczegó³y formatu wyj¶ciowego:\n"
+"*  -D, --ifdef=NAZNA                     format `#ifdef NAZWA'\n"
+"*      --changed-group-format=FORMAT     u¿ycie FORMATU dla linii zmienionych\n"
+"*      --new-group-format=FORMAT         u¿ycie FORMATU dla linii dodanych\n"
+"*      --new-line-format=FORMAT          u¿ycie FORMATU dla linii dodanej\n"
+"*      --old-group-format=FORMAT         u¿ycie FORMATU dla linii usuniêtych\n"
+"*      --old-line-format=FORMAT          u¿ycie FORMATU dla linii usuniêtej\n"
+"*      --unchanged-group-format=FORMAT   u¿ycie FORMATU dla linii niezmienonych\n"
+"*      --unchanged-line-format=FORMAT    u¿ycie FORMATU dla linii niezmienionej\n"
+"*      --line-format=FORMAT              jak --{old,new,unchanged}-line-format\n"
+"                                         stary, nowy, niezmieniony format linii\n"
 
 #: src/mdiff.c:3901
 msgid ""
@@ -270,6 +313,12 @@ msgid ""
 "*  -f, --forward-ed       mix between -e and -n (not very useful)\n"
 "*  -n, --rcs              output RCS format (internally used by RCS)\n"
 msgstr ""
+"\n"
+"Formaty skryptowe:\n"
+"  (zadn± z -CDUcefnuy)    zwyk³y diff\n"
+"*  -e, --ed               skrypt dla `ed'\n"
+"*  -f, --forward-ed       po³±cznie -e i -n (niezbyt u¿yteczne)\n"
+"*  -n, --rcs              format RCS (u¿ywane wewnêtrznie przez RCS)\n"
 
 #: src/mdiff.c:3910
 msgid ""
@@ -278,19 +327,33 @@ msgid ""
 "*  -F, --show-function-line=REGEXP   show previous context matching REGEXP\n"
 "*  -p, --show-c-function             show which C function for each change\n"
 msgstr ""
+"\n"
+"Formaty kotekstowe i zunifikowane:\n"
+"*  -F, --show-function-line=WYR_REG  pokazywanie poprzedniego kontekstu\n"
+"                                     pasuj±cego do WYR_REG\n"
+"*  -p, --show-c-function             pokazanie jakiej funkcji C dotyczy ka¿da\n"
+"                                     zmiana\n"
 
 #: src/mdiff.c:3917
 msgid ""
 "\n"
 "*  -C, --context=LINES         as -c, also select context size in lines\n"
-"*  -L, --label=LABEL           use from/to LABEL instead of file name "
-"(twice)\n"
+"*  -L, --label=LABEL           use from/to LABEL instead of file name (twice)\n"
 "*  -U, --unified=LINES         as -u, also select context size in lines\n"
-"*  -c, --context               output context diffs (default 3 context "
-"lines)\n"
+"*  -c, --context               output context diffs (default 3 context lines)\n"
 "*  -u, --unified               output unidiffs (default 3 context lines)\n"
 "*  -LINES                      (obsolete: select context size in lines)\n"
 msgstr ""
+"\n"
+"*  -C, --context=LINIE         jak -c i wybranie rozmiaru kontekstu w liniach\n"
+"*  -L, --label=ETYKIETA        u¿ycie ETYKIETY od/do zamiast nazwy pliku (dwa\n"
+"                               razy)\n"
+"*  -U, --unified=LINIE         jak -u i wybranie rozmiaru kontekstu w liniach\n"
+"*  -c, --context               wynik w postaci diff-a kontekstowego (domy¶lnie\n"
+"                               3 linie kontekstu\n"
+"*  -u, --unified               wynik w postaci diff-a zunifikowanego\n"
+"                               (domy¶lnie 3 linie kontekstu)\n"
+"*  -LINES                      (przestarza³e: wybranie rozmiaru kontekstu)\n"
 
 #: src/mdiff.c:3927
 msgid ""
@@ -302,6 +365,14 @@ msgid ""
 "*      --sdiff-merge-assist      (internally used by `sdiff')\n"
 "*      --suppress-common-lines   do not print common lines\n"
 msgstr ""
+"\n"
+"Format dwukolumnowy:\n"
+"*  -W, --width=KOLUMNY           szeroko¶æ w KOLUMNACH\n"
+"*  -y, --side-by-side            format wyj¶ciowy dwukolumnowy\n"
+"*      --left-column             wypisanie tylko lewej kolumny, je¿eli jest\n"
+"                                 wspólna\n"
+"*      --sdiff-merge-assist      (u¿ywane wewnêtrznie przez `sdiff')\n"
+"*      --suppress-common-lines   bez wypisywania linii wspólnych\n"
 
 #: src/mdiff.c:3937
 msgid ""
@@ -314,17 +385,31 @@ msgid ""
 "  %%FN          use SPECIF specification F to print VARIABLE value N\n"
 "  %%<           [group] old, each line through --old-line-format\n"
 "  %%>           [group] new, each line through --new-line-format\n"
-"  %%=           [group] unchanged, each line through --unchanged-line-"
-"format\n"
+"  %%=           [group] unchanged, each line through --unchanged-line-format\n"
 "  %%l           [line] without its possible trailing newline\n"
 "  %%L           [line] with its possible trailing newline\n"
 msgstr ""
+"\n"
+"FORMAT sk³ada siê ze zrozumia³ych znaków, oprócz:\n"
+"  %%%%           pojedyñczy %%\n"
+"  %%c'Z'        znak Z w cudzys³owach pojedyñczych\n"
+"  %%c'\\O'       znak o warto¶ci 0, od 1 do 3 cyfr ósemkowych\n"
+"  %%(A=B?T:E)   je¿eli A równe B, wtedy T, w przeciwnym przypadku E; A B -\n"
+"                liczba lub ZMIENNA, T E - FORMAT\n"
+"  %%FN          u¿ycie F w SPECYFIKACJI do wypisanie warto¶ci ZMIENNEJ\n"
+"  %%<           [grupa] stara, ka¿da linia przez --old-line-format\n"
+"  %%>           [grupa] nowa, ka¿da linia przez --new-line-format\n"
+"  %%=           [grupa] niezmieniona, ka¿da linia przez --unchanged-line-format\n"
+"  %%l           [linia] bez wypisania koñcowego znaku nowej linii\n"
+"  %%L           [linia] z wypisaniem koñcowego znaku nowej linii\n"
 
 #: src/mdiff.c:3952
 msgid ""
 "\n"
 "SPECIF is [-][W[.D]]{doxX} as in C printf\n"
 msgstr ""
+"\n"
+"SPECYF to [-][W[.D]]{doxX}, jak w printf w C\n"
 
 #: src/mdiff.c:3957
 msgid ""
@@ -336,6 +421,13 @@ msgid ""
 "  {mM}   line number just after group\n"
 "  {nN}   number of lines in the group\n"
 msgstr ""
+"\n"
+"ZMIENNA to {eflnm} dla starej grupy, {EFLMN} dla nowej\n"
+"  {eE}   numer linii tu¿ przed grup±\n"
+"  {fF}   pierwszy numer linii w grupie\n"
+"  {lL}   ostatni numer linii w grupie\n"
+"  {mM}   numer linii tu¿ za grup±\n"
+"  {nN}   ilo¶c linii w grupie\n"
 
 #: src/mdiff.c:3967
 msgid ""
@@ -357,6 +449,22 @@ msgid ""
 "  -p, --show-c-function     show which C function each change is in\n"
 "  -F, --show-function-line=RE show the most recent line matching RE\n"
 msgstr ""
+"\n"
+"  -i, --ignore-case         traktowanie tak samo ma³ych i wielkich litery\n"
+"  -w, --ignore-all-space    zignorowanie wszlekich odstêpów\n"
+"  -b, --ignore-space-change zignorowanie zmian w ilo¶ci odstêpów\n"
+"  -B, --ignore-blank-lines  zignorowanie zmian je¿eli dotycz± pustych linii\n"
+"  -I, --ignore-matching-lines=WR  zignorowanie zmian linii pasuj±cych do WR\n"
+"  -a, --text                traktowanie wszystkich plików jak tekstowych\n"
+"  -c, --context[=ILE]       wynik w postaci diff-a kontekstowego,\n"
+"                            ILE linii kontekstu\n"
+"  -u, --unified[=ILE]       wynik w postaci diff-a zunifikowanego\n"
+"                            ILE linii kontekstu\n"
+"  -C, --context=ILE         ILE linii skopiowanego kontekstu\n"
+"  -U, --unified=ILE         ILE linii zunifikowanego kontekstu\n"
+"  -L, --label=ETYKIETA      ETYKIETA w miejsce nazwy pliku\n"
+"  -p, --show-c-function     pokazanie w której funkcji C jest zmiana\n"
+"  -F, --show-function-line=WR  pokazanie ostatniej linii pasuj±cej do WR\n"
 
 #: src/mdiff.c:3986
 msgid ""
@@ -364,8 +472,7 @@ msgid ""
 "  -e, --ed                  output an ed script\n"
 "  -n, --rcs                 output an RCS format diff\n"
 "  -y, --side-by-side        output in two columns\n"
-"  -w, --width=NUM           output at most NUM (default 130) characters per "
-"line\n"
+"  -w, --width=NUM           output at most NUM (default 130) characters per line\n"
 "      --left-column         output only the left column of common lines\n"
 "      --suppress-common-lines do not output common lines\n"
 "  -D, --ifdef=NAME          output merged file to show `#ifdef NAME' diffs\n"
@@ -375,6 +482,19 @@ msgid ""
 "  -l, --paginate            pass the output through `pr' to paginate it\n"
 "  -t, --expand-tabs         expand tabs to spaces in output\n"
 msgstr ""
+"  -q, --brief               naisanie tylko czy plik siê ró¿ni±\n"
+"  -e, --ed                  wynik w postaci skryptu ed-a\n"
+"  -n, --rcs                 wynik w postaci diff-a RCS\n"
+"  -y, --side-by-side        wynik w dwóch kolumnach\n"
+"  -w, --width=ILE           najwy¿ej ILE (domy¶lnie 130) znaków w linii\n"
+"      --left-column         tylko lewa kolumna wspólnych linii\n"
+"      --suppress-common-lines  bez wspólnych linii\n"
+"  -D, --ifdef=NAZWA         plik po³±czony dla pokazania ró¿nic `#ifdef NAZWA'\n"
+"      --TYPG-group-format=FMTG  grupy wej¶ciowe typu TYPG formatowane FMTG\n"
+"      --line-format=FMTL    linie wej¶ciowe formatowane LFMT\n"
+"      --TYPL-line-format=FMTL  linie wej¶ciowe typu TYPL formatowane LFMT\n"
+"  -l, --paginate            wynik przez `pr' ¿eby podzieliæ na strony\n"
+"  -t, --expand-tabs         rozwiniêcie TABów na spacje w wyniku\n"
 
 #: src/mdiff.c:4001
 msgid ""
@@ -388,15 +508,27 @@ msgid ""
 "  -S, --starting-file=FILE  start with FILE when comparing directories\n"
 "      --horizon-lines=NUM   keep NUM lines of the common prefix and suffix\n"
 "  -d, --minimal             try hard to find a smaller set of changes\n"
-"  -H, --speed-large-files   assume large files and many scattered small "
-"changes\n"
+"  -H, --speed-large-files   assume large files and many scattered small changes\n"
 msgstr ""
+"  -T, --initial-tab         przesuniêcie TABów przez dodanie jednego\n"
+"  -r, --recursive           rekurencyjne porównanie katalogów\n"
+"  -N, --new-file            brakuj±ce pliki traktowane jak puste\n"
+"  -P, --unidirectional-new-file  brakuj±ce pierwsze pliki jak puste\n"
+"  -s, --report-identical-files  informowanie, ¿e dwa pliki s± identyczne\n"
+"  -x, --exclude=WZORZEC     pominiêcie plików pasuj±cych do WZORCA\n"
+"  -X, --exclude-from=PLIK   pominiêcie plików pasuj±cych do wzorców w PLIKU\n"
+"  -S, --starting-file=PLIK  rozpoczêcie od PLIKU przy porównywaniu katalogów\n"
+"      --horizon-lines=ILE   ILE linii wspólnego kontekstu przed i po\n"
+"  -d, --minimal             próba znalezienia mniejszego zestawu zmian\n"
+"  -H, --speed-large-files   za³o¿enie: du¿e pliki z wieloma ma³ymi zmianami\n"
 
 #: src/mdiff.c:4016
 msgid ""
 "\n"
 "By default, context diffs have an horizon of two lines.\n"
 msgstr ""
+"\n"
+"Domy¶lnie diff kontekstowy ma dwie linie kontekstu.\n"
 
 #: src/mdiff.c:4022
 msgid ""
@@ -414,6 +546,20 @@ msgid ""
 "      E  F-1\n"
 "      M  L+1\n"
 msgstr ""
+"\n"
+"TYPL to `old' (stary), `new' (nowy) albo `unchanged' (bez zmian). TYPG jak\n"
+"TYPL albo `changed' (zmieniony). GFMT mo¿e zawieraæ:\n"
+"  %<  linie z PLIKU1\n"
+"  %>  linie z PLIKU2\n"
+"  %=  linie wspólne PLIKU1 i PLIKU2\n"
+"  %[-][SZER][.[DOK£]]{doxX}ZNAK  specyfikacja formatowania znaku w stylu\n"
+"  printf. Nastêpuj±ce znaki oznaczaj± nowe grupy, analogiczne ma³e litery -\n"
+"  stare grupy:\n"
+"      F  numer pierwszej linii\n"
+"      L  numer ostatniej linii\n"
+"      N  ilo¶c linii = L-F+1\n"
+"      E  F-1\n"
+"      M  L+1\n"
 
 #: src/mdiff.c:4037
 msgid ""
@@ -426,6 +572,14 @@ msgid ""
 "  %c'C'  the single character C\n"
 "  %c'\\OOO'  the character with octal code OOO\n"
 msgstr ""
+"FMTL mo¿e zawieraæ:\n"
+"  %L  zawarto¶æ linii\n"
+"  %l  zawarto¶æ linii bez koñcowych znaków nowej linii\n"
+"  %[-][SZER][.[DOK£]]{doxX}n  specyfikacja formatowania linii wej¶ciowej w\n"
+"  stylu printf. FMTG i FMTL mog± zawieraæ:\n"
+"  %%  %\n"
+"  %c'Z'  pojedyñczy znak Z\n"
+"  %c'\\OOO'  znak o kodzie ósemkowym OOO\n"
 
 #: src/mdiff.c:4049
 msgid ""
@@ -433,30 +587,34 @@ msgid ""
 "Old mdiff options:\n"
 "*  -f, --fuzz-items=ITEMS     no more than ITEMS non matching in a cluster\n"
 msgstr ""
+"\n"
+"Stare opcje mdiff-a:\n"
+"*  -f, --fuzz-items=ELEM      nie wiêcej ni¿ ELEM nie pasuj±cych elementów w\n"
+"                              zestawie\n"
 
 #: src/mdiff.c:4055
 msgid ""
 "\n"
 "With no FILE, or when FILE is -, read standard input.\n"
 msgstr ""
+"\n"
+"Bez PLIKU albo gdy PLIK to -, czytane jest standardowe wej¶cie.\n"
 
 #: src/mdiff.c:4059 src/unify.c:297 src/wdiff.c:1147
-#, fuzzy
 msgid ""
 "\n"
 "Report bugs to <wdiff-bugs@iro.umontreal.ca>.\n"
 msgstr ""
 "\n"
-"Informacje o b³êdach wysy³aj do <wdiff-bugs@gnu.ai.mit.edu>.\n"
+"Informacje o b³êdach wysy³aj do wdiff-bugs@iro.umontreal.ca .\n"
 
 #: src/mdiff.c:4370
-#, fuzzy
 msgid "Cannot use -z, termcap not available."
-msgstr "Nie mogê u¿yæ -t, nie ma termcap-a."
+msgstr "Nie mo¿na u¿yæ -z, nie ma termcap-a."
 
 #: src/mdiff.c:4409
 msgid "Word merging for two files only (so far)"
-msgstr ""
+msgstr "£±czenie s³ów z dwóch plików (na razie)"
 
 #: src/mdiff.c:4425
 msgid ""
@@ -472,7 +630,7 @@ msgid ""
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
 msgstr ""
 "Ten program jest darmowy; warunki kopiowania s± opisane w ¼ród³ach.\n"
-"Autorzy nie daj± ¯ADNYCH gwarancji, w tym nawet gwarancji SPRZEDAWALNO¦CI\n"
+"Autorzy nie daj± ¯ADNYCH gwarancji, w tym nawet gwarancji JAKO¦CI\n"
 "lub PRZYDATNO¦CI DO KONKRETNYCH CELÓW.\n"
 
 #: src/mdiff.c:4433 src/wdiff.c:1229
@@ -485,16 +643,16 @@ msgstr ""
 
 #: src/mdiff.c:4469
 msgid "Options -123RSYZ meaningful only when two inputs."
-msgstr ""
+msgstr "Opcje -123RSYZ maj± znaczenie tylko gdy s± dwa zestawy danych wej¶ciowych."
 
 #: src/unify.c:142
 #, c-format
 msgid "Could not find a name for the diff at line %ld"
-msgstr "Nie mogê znale¼æ nazwy pliku ró¿nic w linii %ld"
+msgstr "Nie mo¿na znale¼æ nazwy pliku ró¿nic w linii %ld"
 
 #: src/unify.c:275
 msgid "unify - Transforms context diffs into unidiffs, or vice-versa.\n"
-msgstr ""
+msgstr "unify -  Przekszta³cenie diff-a kontekstowego w zunifikowany i odwrotnie.\n"
 
 #: src/unify.c:278
 #, c-format
@@ -503,7 +661,7 @@ msgid ""
 "Usage: %s [OPTION]... [FILE]\n"
 msgstr ""
 "\n"
-"U¿ycie: %s [OPCJA]... [PLIK]\n"
+"Sk³adnia: %s [OPCJA]... [PLIK]\n"
 
 #: src/unify.c:281
 msgid ""
@@ -523,24 +681,24 @@ msgid ""
 "If FILE is not specified, read standard input.\n"
 msgstr ""
 "\n"
-"  -c, --context-diffs    wymu¶ ró¿nice kontekstowe\n"
-"  -e, --echo-comments    przekazuj komentarze na stderr\n"
-"  -o, --old-diffs        twórz ró¿nice w starym stylu\n"
-"  -p, --patch-format     u¿yj formatu patcha\n"
-"  -P                     to samo co -p\n"
-"  -s, --strip-comments   usuñ linie komentarzy\n"
-"  -u, --unidiffs         wymu¶ ró¿nicê unidiffs\n"
-"  -U                     to samo co -p i -u\n"
-"  -=, --use-equals       zamieñ spacje na znaki równo¶ci w unidiffs\n"
-"      --help             wy¶wietl ten opis i zakoñcz\n"
-"      --version          wypisz informacjê o wersji i zakoñcz\n"
+"  -c, --context-diffs    wynik jako dif kontekstowy\n"
+"  -e, --echo-comments    wypisywanie komentarzy na standardowym wyj¶ciu b³êdu\n"
+"  -o, --old-diffs        wynik jako diff w starym stylu\n"
+"  -p, --patch-format     wynik w formacie patcha\n"
+"  -P                     to samo co  -p\n"
+"  -s, --strip-comments   usuniêcie linii komentarzy\n"
+"  -u, --unidiffs         wynik jako diff zunifikowany\n"
+"  -U                     to samo co  -p  i  -u\n"
+"  -=, --use-equals       zamiania spacji na `=' w diff-ie zunifikowanym\n"
+"      --help             wy¶wietlenie tego opisu i zakoñczenie\n"
+"      --version          wypisanie informacji o wersji i zakoñczenie\n"
 "\n"
-"Je¿eli plik nie jest podany czytaj standardowe wej¶cie.\n"
+"Je¿eli PLIK nie jest podany, czytane jest standardowe wej¶cie.\n"
 
 #: src/unify.c:390
 #, c-format
 msgid "Unable to open `%s'"
-msgstr "Nie mogê otworzyæ '%s'"
+msgstr "Nie mo¿na otworzyæ '%s'"
 
 #: src/unify.c:396
 msgid "Only one filename allowed"
@@ -552,7 +710,7 @@ msgid ""
 "Copyright (C) 1994, 1997 Free Software Foundation, Inc.\n"
 msgstr ""
 "\n"
-"Copyright (C) 1997 Free Software Foundation, Inc.\n"
+"Copyright (C) 1994, 1997 Free Software Foundation, Inc.\n"
 
 #: src/unify.c:413
 msgid ""
@@ -565,7 +723,7 @@ msgstr ""
 #: src/unify.c:552
 #, c-format
 msgid "Invalid unified diff header at line %ld"
-msgstr "B³êdny nag³owek zunifikowanego pliku ró¿nic w linii %ld"
+msgstr "B³êdny nag³ówek zunifikowanego pliku ró¿nic w linii %ld"
 
 #: src/unify.c:594
 #, c-format
@@ -603,13 +761,12 @@ msgid ""
 "along with this program; if not, write to the Free Software Foundation,\n"
 "Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.\n"
 msgstr ""
-"Ten program jest darmowy; mo¿esz rozprowadzaæ go i/lub modyfikowaæ "
-"zachowuj±c\n"
+"Ten program jest darmowy; mo¿esz rozprowadzaæ go i/lub modyfikowaæ zachowuj±c\n"
 "warunki Powszechnej Licencji Publicznej GNU (General Public Licence), \n"
 "opublikowanej przez Free Software Foundation, w wersji 2 lub wy¿szej.\n"
 "\n"
 "program ten jest rozprowadzany w nadziei, ¿e bêdzie przydatny,\n"
-"ale BEZ ¯ADNEJ GWARANCJI, nawet bez domy¶lnej gwarancji SPRZEDAWALNO¦CI\n"
+"ale BEZ ¯ADNEJ GWARANCJI, nawet bez domy¶lnej gwarancji JAKO¦CI\n"
 "lub PRZYDATNO¦CI DO KONKRETNYCH ZASTOSOWAÑ. Szczegó³y znajdziesz\n"
 "w Powszechnej Licencji Publicznej GNU.\n"
 "\n"
@@ -619,17 +776,18 @@ msgstr ""
 
 #: src/wdiff.c:1119
 msgid "wdiff - Compares words in two files and report differences.\n"
-msgstr ""
+msgstr "wdiff - Porównuje s³owa w dwóch plikach i informuje o ró¿nicach.\n"
 
 #: src/wdiff.c:1122
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "\n"
 "Usage: %s [OPTION]... FILE1 FILE2\n"
-msgstr "U¿ycie: %s [OPCJA]... PLIK1 PLIK2\n"
+msgstr ""
+"\n"
+"Sk³adnia %s [OPCJA]... PLIK1 PLIK2\n"
 
 #: src/wdiff.c:1126
-#, fuzzy
 msgid ""
 "Mandatory arguments to long options are mandatory for short options too.\n"
 "\n"
@@ -654,54 +812,40 @@ msgid ""
 msgstr ""
 "Argumenty obowi±zkowe dla d³ugich opcji s± obowi±zkowe te¿ dla krótkich.\n"
 "\n"
-"  -C, --copyright            wypisz informacje o prawach autorskich i "
-"zakoñcz\n"
-"  -V, --version              wypisz informacjê o wersji i zakoñcz\n"
-"  -1, --no-deleted           nie pokazuj skasowanych s³ów\n"
-"  -2, --no-inserted          nie pokazuj dodanych s³ów\n"
-"  -3, --no-common            nie pokazuj wspólnych s³ów\n"
-"  -a, --auto-pager           wywowaj zawsze program do ogl±dania plików\n"
-"  -h, --help                 wy¶wietl ten opis i zakoñcz\n"
-"  -i, --ignore-case          traktuj tak samo ma³e i du¿e litery porównuj±c\n"
+"  -C, --copyright            wypisanie informacji o prawach autorskich i\n"
+"                             zakoñczenie\n"
+"  -K, --no-init-term         jak  -t, ale bez ³añcuchów inicjalizuj±cych\n"
+"  -V, --version              wypisanie informacji o wersji i zakoñczenie\n"
+"  -1, --no-deleted           bez pokazywania skasowanych s³ów\n"
+"  -2, --no-inserted          bez pokazywania dodanych s³ów\n"
+"  -3, --no-common            bez pokazywania wspólnych s³ów\n"
+"  -a, --auto-pager           wywo³anie programu do ogl±dania plików\n"
+"  -h, --help                 wy¶wietlenie ten opisu i zakoñczenie\n"
+"  -i, --ignore-case          traktowanie tak samo ma³ych i wielkich litery\n"
+"                             przy porównaniach\n"
 "  -l, --less-mode            odmiana trybu drukowania dla \"less\"\n"
-"  -n, --avoid-wraps          nie przeno¶ pól miêdzy liniami\n"
+"  -n, --avoid-wraps          bez przenoszenia pól miêdzy liniami\n"
 "  -p, --printer              nadrukowanie znaków na siebie\n"
-"  -s, --statistics           podaj ile s³ów zosta³o usuniêtych, dodanych "
-"itp.\n"
-"  -t, --terminal             u¿yj termcapa do wy¶wietlania na terminalu\n"
+"  -s, --statistics           podanie ile s³ów zosta³o usuniêtych, dodanych itp.\n"
+"  -t, --terminal             u¿ycie termcapa do wy¶wietlania na terminalu\n"
 "  -w, --start-delete=£ANCUCH £ANCUCH oznaczaj±cy pocz±tek obszaru kasowania\n"
 "  -x, --end-delete=£ANCUCH   £ANCUCH oznaczaj±cy koniec obszaru kasowania\n"
 "  -y, --start-insert=£ANCUCH £ANCUCH oznaczj±cy pocz±tek obszaru dodanego\n"
 "  -z, --end-insert=£ANCUCH   £ANCUCH oznaczaj±cy koniec obszaru dodanego\n"
 
 #: src/wdiff.c:1221
-#, fuzzy
 msgid ""
 "\n"
 "Copyright (C) 1992, 1997 Free Software Foundation, Inc.\n"
 msgstr ""
 "\n"
-"Copyright (C) 1997 Free Software Foundation, Inc.\n"
+"Copyright (C) 1992, 1997 Free Software Foundation, Inc.\n"
 
 #: src/wdiff.c:1276
 msgid "Cannot use -t, termcap not available."
-msgstr "Nie mogê u¿yæ -t, nie ma termcap-a."
+msgstr "Nie mo¿na u¿yæ -t, nie ma termcap-a."
 
 # czy plików? - rzm
 #: src/wdiff.c:1301
 msgid "Missing file arguments"
 msgstr "Brakuj±ce argumenty plikowe"
-
-#~ msgid "Specify a terminal type with `setenv TERM <yourtype>'."
-#~ msgstr "Podaj typ terminala przez `setenv TERM <typ>'."
-
-#, fuzzy
-#~ msgid "Both files cannot be standard input."
-#~ msgstr "Oba pliki nie mog± byæ standardowym wej¶ciem."
-
-#~ msgid ""
-#~ "\n"
-#~ "Report bugs to <recode-bugs@gnu.ai.mit.edu>.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Informacje o b³êdach wysy³aj do <wdiff-bugs@gnu.ai.mit.edu>.\n"
