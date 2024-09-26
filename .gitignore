@@ -1,7 +1,3 @@
-.deps
-.dirstamp
-Makefile
-Makefile.in
 **/po/*.gmo
 **/po/*.pot
 **/po/POTFILES
@@ -19,6 +15,10 @@ Makefile.in
 ./configure
 ./stamp-h1
 ./wdiff-*.tar*
+.deps
+.dirstamp
+Makefile
+Makefile.in
 build-aux/compile
 build-aux/config.guess
 build-aux/config.sub
