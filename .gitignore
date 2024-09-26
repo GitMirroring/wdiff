@@ -3,7 +3,8 @@
 **/po/POTFILES
 **/po/remove-potcdate.sed
 **/po/stamp-po
-./.vc.list
+*.[ao]
+*~
 ./ChangeLog
 ./INSTALL
 ./aclocal.m4
@@ -17,8 +18,11 @@
 ./wdiff-*.tar*
 .deps
 .dirstamp
+ChangeLog
 Makefile
 Makefile.in
+aclocal.m4
+autom4te.cache
 build-aux/compile
 build-aux/config.guess
 build-aux/config.sub
@@ -27,6 +31,11 @@ build-aux/install-sh
 build-aux/mdate-sh
 build-aux/missing
 build-aux/texinfo.tex
+config.h
+config.h.in
+config.log
+config.status
+configure
 doc/flags.texi
 doc/manual
 doc/stamp-vti
@@ -81,8 +90,10 @@ src/mdiff
 src/unify
 src/wdiff
 src/wdiff2
+stamp-h1
 tests/atconfig
 tests/package.m4
 tests/testsuite
 tests/testsuite.dir
 tests/testsuite.log
+wdiff-*.*.*
