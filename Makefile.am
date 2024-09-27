@@ -12,11 +12,29 @@ EXTRA_DIST =
 # --------- #
 
 EXTRA_DIST += ChangeLog
-ChangeLog:
-	LC_ALL=en_US.utf8 \
-	bzr log --gnu-changelog --include-merged --omit-merges > $@.tmp
-	cat $@.old >> $@.tmp
-	mv $@.tmp $@
+
+# Ensure no read-only files in the tar archive.
+# Log the version in the tar archive.
+dist-hook: gen-ChangeLog
+	$(AM_V_GEN)chmod -R +rw $(distdir)
+	$(AM_V_GEN)echo $(VERSION) > $(distdir)/.tar-archive-version
+
+.PHONY: gen-ChangeLog
+gen-ChangeLog:
+	$(AM_V_GEN)if test -d .git; then				\
+	  log_fix="$(srcdir)/build-aux/git-log-fix";			\
+	  test -e "$$log_fix"						\
+	    && amend_git_log="--amend=$$log_fix"			\
+	    || amend_git_log=;						\
+	  $(top_srcdir)/build-aux/gitlog-to-changelog $$amend_git_log	\
+	    -- > $(distdir)/cl-t &&		\
+	    cat ChangeLog.old >> $(distdir)/cl-t &&			\
+	    { printf '\n\nSee the source repo for older entries\n'	\
+	      >> $(distdir)/cl-t &&					\
+	      rm -f $(distdir)/ChangeLog &&				\
+	      mv $(distdir)/cl-t $(distdir)/ChangeLog; }		\
+	fi
+
 
 # -------------- #
 # helper scripts #
