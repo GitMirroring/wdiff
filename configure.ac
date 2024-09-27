@@ -37,7 +37,7 @@ AM_GNU_GETTEXT_VERSION([0.18])
 AM_GNU_GETTEXT([external], [need-ngettext])
 
 AC_ARG_WITH([default-pager],
- AC_HELP_STRING([--with-default-pager=PATH],
+ AS_HELP_STRING([--with-default-pager=PATH],
   [Use PATH as the pager if the PAGER environment variable isn't set]),
  [AS_CASE([$withval],
   [yes], [AC_MSG_ERROR([--with-default-pager=PATH requires a PATH])],
@@ -47,7 +47,7 @@ AC_ARG_WITH([default-pager],
 
 # Handling of experimental applications
 AC_ARG_ENABLE([experimental],
- AC_HELP_STRING([--enable-experimental],
+ AS_HELP_STRING([--enable-experimental],
   [enable experimental applications (mdiff, unify, wdiff2)]),
  [AS_CASE([$enableval],
   [yes], [EXPERIMENTAL="mdiff unify wdiff2"],
@@ -76,7 +76,7 @@ AC_SUBST([EXPERIMENTAL_TEXI])
 
 # termcap/curses handling
 AC_ARG_WITH([termcap],
- AC_HELP_STRING([--with-termcap@<:@=LIB@:>@],
+ AS_HELP_STRING([--with-termcap@<:@=LIB@:>@],
   [use termcap library LIB, e.g. ncursesw]),
  [], [with_termcap=auto])
 AS_IF([test "x$with_termcap" != xno], [
