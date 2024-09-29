@@ -19,6 +19,7 @@
 .deps
 .dirstamp
 ChangeLog
+INSTALL
 Makefile
 Makefile.in
 aclocal.m4
